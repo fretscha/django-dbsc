@@ -135,7 +135,7 @@ DBSC is a W3C draft. At the time of writing:
 
 | Browser | Status |
 |---|---|
-| Chrome on Windows | Enabled by default since Chrome 145 (needs a TPM) |
+| Chrome on Windows | Available since Chrome 145 (needs a TPM) |
 | Chrome on macOS | Since Chrome 147, rolling out gradually (Secure Enclave) |
 | Firefox, Safari | Not supported. Sessions work as before, without binding. |
 
