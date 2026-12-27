@@ -6,6 +6,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-25
+
+Documentation only. The code is identical to 0.2.0.
+
+### Changed
+
+- README: the browser support table says DBSC is "available" in Chrome 145 on Windows, not "enabled by default".
+  Google's own sources disagree on whether that version had it switched on for everyone.
+
 ## [0.2.1] - 2026-11-24
 
 Documentation only. The code is identical to 0.2.0. This release exists so the PyPI project page shows the current
@@ -78,7 +87,8 @@ First usable release. It implements the server side of the
 - The first refresh after registration takes one extra `403` round trip in Chrome.
 - Site-scoped sessions (`include_site`) and federated sessions are not supported.
 
-[Unreleased]: https://github.com/fretscha/django-dbsc/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/fretscha/django-dbsc/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/fretscha/django-dbsc/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/fretscha/django-dbsc/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/fretscha/django-dbsc/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/fretscha/django-dbsc/compare/v0.1.0...v0.1.1
